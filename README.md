@@ -49,5 +49,8 @@ Store game statistics in a file or database
 
 Add multiplayer mode
 
+# output of number guessing game:
+https://github.com/palpari181-boop/Number-guessing-game-/blob/0a06480b3c45666e173f884f4089715a7ca1bd39/output%20image.PNG
+
 
 
